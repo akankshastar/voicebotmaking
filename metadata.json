@@ -1,0 +1,13 @@
+{
+  "name": "FitPulse AI",
+  "description": "Your intelligent personal fitness coach for workouts, nutrition, and daily motivation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Conversational Assistant",
+    "Voice Interaction",
+    "Personalized Workouts",
+    "Nutrition Guidance"
+  ]
+}
